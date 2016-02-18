@@ -1,3 +1,3 @@
 # **Wiki**
 ___
-[seccio hola](prova hola)
+[hola](prova hola)
